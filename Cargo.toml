@@ -11,7 +11,7 @@ clap = { version = "4.5.23", features = ["cargo", "wrap_help"] }
 indicatif = "0.17.9"
 inquire = "0.7.5"
 librqbit-buffers = "4.1.0"
-librqbit-core = "4.0.1"
+librqbit-core = "5.0.0"
 walkdir = "2.5.0"
 path-clean = "1.0.1"
 term-painter = "0.4.0"
